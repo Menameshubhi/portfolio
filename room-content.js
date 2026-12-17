@@ -63,10 +63,10 @@ window.CONTENT = {
   "spotify": {
     "user": "menameshubhi",
     "profile": "https://open.spotify.com/user/menameshubhi",
-    "trackUri": "spotify:track:49JeKZqejPtqJKpK7x9Ew4",
-    "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b2de0f5e12f0b369fde79953",
-    "title": "Patient Zero",
-    "artist": "Taylor Swift",
+    "trackUri": "spotify:track:5QOBT97OmYCZo1W5u7tRrB",
+    "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bcf3b3664ace77b5cd718d1f",
+    "title": "ten",
+    "artist": "Fred again.., Jozzy",
     "caption": "I'm listening to this on repeat"
   },
   "hobbies": {
