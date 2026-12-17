@@ -1,97 +1,104 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Shubhangi Sharma · Product Designer</title>
-  <meta name="description" content="Explore the interactive portfolio of Shubhangi Sharma, a Product Designer with 5+ years of experience. Walk through her world and visit the places she has worked.">
-  <meta name="theme-color" content="#B8DC98">
-  <meta property="og:title" content="Shubhangi Sharma · Product Designer">
-  <meta property="og:description" content="An explorable, illustrated portfolio. Click a building to explore my journey.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubhangi Sharma — Product Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Intel+One+Mono:wght@300;400;500;600;700&family=Nokora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="room3d.css?v=11">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
-  <a class="skip-link" href="#directory" data-open-directory>Skip to the project directory</a>
 
-  <div id="loader" class="loader" role="status" aria-live="polite">
-    <div class="loader-card">
-      <div id="loader-art" class="loader-art"></div>
-      <p class="loader-title">Setting up Shubhangi’s world…</p>
-      <div class="loader-bar" aria-hidden="true"><span></span></div>
+<header class="nav">
+  <a class="logo" href="#home">Shubhangi</a>
+  <nav><a href="#work">Work</a><a href="#me">About</a><a href="#playground">Playground</a><a href="https://drive.google.com/file/d/1aO04Zy1ZIdRG37FtXN1p9bG4LeK8wnMf/view?usp=drive_link" target="_blank" rel="noopener">Resume</a></nav>
+  <div class="socials"><a class="soc s-blue" href="https://www.linkedin.com/in/shubhangi-sharma-product/" target="_blank" rel="noopener">LinkedIn</a><a class="soc s-pink" href="https://www.figma.com/@shubhangi_" target="_blank" rel="noopener">Figma</a><a class="soc s-amber" href="https://github.com/Menameshubhi/" target="_blank" rel="noopener">GitHub</a></div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <span class="hello">👾 Hello there...</span>
+    <h1>My itch to fix every problem <br>made me a product designer</h1>
+    <p>Spent 5 years trimming 10-step workflows into effortless products, and got curious enough to start shipping them in live code myself.</p>
+    <div class="tags"><span>Product Designer</span><span class="dot">•</span><span>AI Enthusiast</span></div>
+    <a class="pbtn" href="https://www.linkedin.com/in/shubhangi-sharma-product/" target="_blank" rel="noopener">Connect Now</a>
+  </div>
+  <div class="art-wrap"><div class="art-box">
+    <div class="st s-vinyl"><img src="Floating elements/vinyl.png" alt=""></div>
+    <div class="s-photo"><div class="crop"><img src="figma/photo.png" alt="Portrait of Shubhangi"></div><img class="frame" src="figma/frame.png" alt=""></div>
+    <img class="st s-drink" src="figma/drink.png" alt="">
+    <img class="st s-book" src="figma/book.png" alt="Atomic Habits">
+    <div class="st s-code"><img src="figma/bubble-code.png" alt=""><p>Code -&gt; Test repeat.</p></div>
+    <div class="st s-design"><img src="figma/bubble-design.png" alt=""><p>I design solutions</p></div>
+  </div></div>
+</section>
+
+<section id="work" class="sec cases">
+  <p class="eyebrow-s">Case studies</p>
+  <h2 class="h-sec">Think. Design.<br>Develop. Launch. Test</h2><p class="h-sub">(Do it all again..)</p>
+  <div class="case-grid"><a class="case c-purple" href="projects/ai-driven-sales-intelligence-ecosystem.html">
+  <div class="case-media"><img class="shape" src="figma/card-purple.svg" alt=""><img class="shot-case" src="img/work/sales.jpg" alt="Sales Intelligence Ecosystem screens" style="--shape:url(figma/card-purple.svg)"><span class="go"><img src="figma/arrow.svg" alt=""></span></div>
+  <h3>Sales Intelligence Ecosystem</h3><ul class="case-points"><li>Grew time spent on the website by 84%</li><li>Improved onboarding by 35%</li><li>Increased user retention by 25%</li></ul></a><a class="case c-amber" href="projects/ai-resume-analyser.html">
+  <div class="case-media"><img class="shape" src="figma/card-amber.svg" alt=""><img class="shot-case" src="img/work/career.jpg" alt="AI-Driven Career Agent screens" style="--shape:url(figma/card-amber.svg)"><span class="go"><img src="figma/arrow.svg" alt=""></span></div>
+  <h3>AI-Driven Career Agent</h3><ul class="case-points"><li>Improved perceived job-search by 40%</li><li>Raised user trust scores by 25%</li><li>Lifted sales conversion by 84%</li></ul></a><a class="case c-pink" href="projects/lifestyle-management.html">
+  <div class="case-media"><img class="shape" src="figma/card-pink.svg" alt=""><img class="shot-case" src="img/work/chronic.jpg" alt="The Chronic Care Ecosystem screens" style="--shape:url(figma/card-pink.svg)"><span class="go"><img src="figma/arrow.svg" alt=""></span></div>
+  <h3>The Chronic Care Ecosystem</h3><ul class="case-points"><li>Boosted platform engagement by 35%</li><li>Improved health-plan rollout efficiency by 16%</li><li>Increased user adherence by 47%</li></ul></a><a class="case c-blue" href="projects/policy-enrolment-portal.html">
+  <div class="case-media"><img class="shape" src="figma/card-blue.svg" alt=""><img class="shot-case" src="img/work/policy.jpg" alt="Medical Policy Enrolment Journey screens" style="--shape:url(figma/card-blue.svg)"><span class="go"><img src="figma/arrow.svg" alt=""></span></div>
+  <h3>Medical Policy Enrolment Journey</h3><ul class="case-points"><li>Raised enrolment completion by 35%</li><li>Grew voluntary top-up purchases by 46%</li><li>Cut HR reach-outs by 60%</li></ul></a></div>
+</section>
+
+<section id="me" class="room3d" aria-label="What Am I">
+  <div class="room3d-card">
+    <div id="hero">
+      <canvas id="scene"></canvas>
+
+      <div class="intro" id="intro">
+        <h1>What Am I</h1>
+        <p class="sub">without my things</p>
+      </div>
+
+      <aside class="panel" id="panel" aria-live="polite">
+        <button class="back" id="back">&larr; back to room</button>
+        <div id="panelBody"></div>
+      </aside>
+
+      <div class="hint" id="hint"><svg class="hint-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v8h4l-7 9-7-9h4z" fill="#e5728c" stroke="#191919" stroke-width="2" stroke-linejoin="miter"/></svg>Click any object the arrow is pointing at</div>
+      <button id="sound" class="sound" type="button" aria-label="Toggle sound">🔊 Sound on</button>
+      <div id="bubble"></div>
+      <div id="tip"></div>
     </div>
   </div>
+</section>
 
-  <header class="topnav">
-    <a class="brand" href="#/home" data-go="home" aria-label="Shubhangi Sharma, Product Designer. Walk home">
-      <span class="brand-avatar" aria-hidden="true"></span>
-      <span class="brand-text"><strong>Shubhangi Sharma</strong><span>Product Designer</span></span>
-    </a>
-    <p class="nav-hint"><span data-icon="pointer"></span> Click a building to explore my journey.</p>
-    <nav class="nav-actions" aria-label="Site">
-      <button type="button" class="btn btn-nav" data-open-directory aria-haspopup="dialog" title="Project directory (D)">
-        <span data-icon="map"></span><span class="btn-label">Directory</span></button>
-      <a class="btn btn-nav" data-resume href="#"><span data-icon="file"></span><span class="btn-label">View Resume</span></a>
-      <button type="button" class="btn btn-nav btn-primary" data-go="future" data-direct><span data-icon="mail"></span><span class="btn-label">Contact Me</span></button>
-      <span class="nav-sep" aria-hidden="true"></span>
-      <button type="button" class="btn btn-nav btn-toggle" id="sound-btn" aria-pressed="false"></button>
-      <button type="button" class="btn btn-nav btn-toggle" id="motion-btn" aria-pressed="false"></button>
-    </nav>
-  </header>
+<section id="playground" class="sec play">
+  <p class="eyebrow-s">Gen AI experiments</p><h2 class="h-sec">Be-friending Claude</h2><p class="h-sub">Solving my own problems</p>
+  <div class="tray"><div class="rail"><article class="pcard"><img class="shot flight" src="figma/flight.png" alt=""><div class="pbody"><div><h3>Flight Navigator</h3><p>An app that takes you out of your boredom when you’re on a flight. It navigates you to the locations visible through your airplane window.</p><p>Brainstorming on the GPS permissions for it now!</p></div><a class="pbtn" href="https://menameshubhi.github.io/Flight-navigator/" target="_blank" rel="noopener">Check Now</a></div></article><article class="pcard"><img class="shot mulam" src="figma/mulam.png" alt=""><div class="pbody"><div><h3>An AI compatible Design System</h3><p>An AI-ready design system built on atomic methodology and strict tokens. Instead of just designing screens, I taught AI visual grammar, atoms and so it knows how to put molecules and components together without going rogue.</p></div><a class="pbtn" href="https://www.figma.com/community/file/1685045428617828936" target="_blank" rel="noopener">Check Now</a></div></article><article class="pcard"><img class="shot snake" src="figma/snake.png" alt=""><div class="pbody"><div><h3>Snake game for my Tech Stack</h3><p>Started as a section for my portfolio I ended up with just a game and no portfolio around it.</p><p>I have my avatar in 8-bit pixel style. My avatar collect all dots that change into tech stake and get attached to my chain.</p></div><a class="pbtn" href="https://menameshubhi.github.io/tech_stack_game/" target="_blank" rel="noopener">Check Now</a></div></article></div></div>
+</section>
 
-  <main>
-    <h1 class="sr-only">Shubhangi Sharma, Product Designer: interactive portfolio</h1>
-    <div id="world" class="world">
-      <div id="stage" class="stage">
-        <svg id="map" class="map" role="group" aria-label="Illustrated map of Shubhangi’s world. Each building is a button: Home, Visit Health, Interview Kickstart, Affixious Consultancy and a future workplace for contact." preserveAspectRatio="xMidYMid meet"></svg>
-      </div>
-    </div>
-    <div id="tip" class="tip" role="tooltip" hidden></div>
-    <div id="bubble" class="bubble" aria-live="polite"></div>
-    <p class="touch-hint"><span data-icon="pointer"></span> Tap a building to explore my journey.</p>
-  </main>
+<section class="sec articles">
+  <p class="eyebrow-s">Articles</p><h2 class="h-sec">From my writer’s personality</h2><p class="h-sub">Sometimes I write what I’ve learnt</p>
+  <div class="rail"><article class="pcard article"><img class="shot" src="https://framerusercontent.com/images/GXVr8FeoGYonKTfPUSaAD5wCIG8.webp?width=1400&amp;height=781" alt=""><div class="pbody"><div><div class="atop"><h3>Dear product designers, designing screens isn’t your job anymore</h3><a class="pbtn icon" href="https://medium.com/design-bootcamp/dear-product-designers-designing-screens-isnt-your-job-anymore-eac0dbee5238" target="_blank" rel="noopener" aria-label="Read: Dear product designers, designing screens isn’t your job anymore"><img src="figma/arrow-dark.svg" alt=""></a></div><p>Interviewers in these rounds are one step ahead; they don’t just give you a static problem, but a progressive one…</p></div></div></article><article class="pcard article"><img class="shot" src="https://framerusercontent.com/images/icJZ5jYs6UEMEool4y6xTiDM.webp?width=974&amp;height=603" alt=""><div class="pbody"><div><div class="atop"><h3>How I Faked My Way to a Tarot Website Using Figma Make</h3><a class="pbtn icon" href="https://medium.com/@menameshubhi/how-i-faked-my-way-to-a-tarot-web-app-using-figma-make-964a5f62fffe" target="_blank" rel="noopener" aria-label="Read: How I Faked My Way to a Tarot Website Using Figma Make"><img src="figma/arrow-dark.svg" alt=""></a></div><p>I recently decided my life didn’t have enough existential dread, so I got really into Tarot card readings…</p></div></div></article><article class="pcard article"><img class="shot" src="https://framerusercontent.com/images/9OkhXVdOOEYm90J8C8KKNMRvMXo.webp?width=1400&amp;height=933" alt=""><div class="pbody"><div><div class="atop"><h3>How to Design an Intuitive Dashboard That’s Not Boring!!</h3><a class="pbtn icon" href="https://medium.com/@menameshubhi/how-to-design-an-anti-boring-informative-dashboard-b9eeda3febe1" target="_blank" rel="noopener" aria-label="Read: How to Design an Intuitive Dashboard That’s Not Boring!!"><img src="figma/arrow-dark.svg" alt=""></a></div><p>With all the data analyzing tools available today, here’s how you can design a dashboard that…</p></div></div></article></div>
+</section>
 
-  <section id="panel" class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
-    <header class="panel-head">
-      <div id="panel-head"></div>
-      <button type="button" class="btn icon-btn panel-close" data-close aria-label="Close window and return to the world"><span data-icon="close"></span></button>
-    </header>
-    <div id="panel-body" class="panel-body"></div>
-  </section>
+<section class="sec reviews">
+  <p class="eyebrow-s">Reviews</p><h2 class="h-sec">Hear from my peers</h2><p class="h-sub">Testimonials</p>
+  <div class="rail"><article class="mail"><header><b>Email</b><span><i><img src="figma/win-min.svg" alt=""></i><i><img src="figma/win-max.svg" alt=""></i><i><img src="figma/win-close.svg" alt=""></i></span></header>
+<div class="from">From: Aniket.Sriwastva@visithealth</div><p>I've been working with Shubhangi, since 1+ year. She's creative and a fast thinker, whenever we came across a blocker in tech, she always stepped up and gave a prompt response to the requirements. Her designs are alive and challenging.</p><footer>Aniket Sriwastva · SDE II (Full-Stack Developer), Visit Health</footer></article><article class="mail"><header><b>Email</b><span><i><img src="figma/win-min.svg" alt=""></i><i><img src="figma/win-max.svg" alt=""></i><i><img src="figma/win-close.svg" alt=""></i></span></header>
+<div class="from">From: Gagan.Vasanth@walmart</div><p>What distinguishes Shubhangi is not only her technical proficiency but also her ability to comprehend the core of a project and translate it into visually compelling designs. Her commitment to user-centric design has played a pivotal role in creating interfaces that not only meet aesthetic standards but also significantly enhance user engagement.</p><footer>Gagan Vasanth · SDE III (Full-Stack Developer), Walmart</footer></article><article class="mail"><header><b>Email</b><span><i><img src="figma/win-min.svg" alt=""></i><i><img src="figma/win-max.svg" alt=""></i><i><img src="figma/win-close.svg" alt=""></i></span></header>
+<div class="from">From: Sourav.Verma@visithealth</div><p>Shubhangi possesses a rare combination of technical expertise and creative flair. Her strong foundation in design principles, coupled with her ability to grasp complex technical concepts, allows her to translate user needs into feasible and impactful product solutions.</p><footer>Sourav Verma · Product Manager, Visit Health | Ex-Swiggy</footer></article><article class="mail"><header><b>Email</b><span><i><img src="figma/win-min.svg" alt=""></i><i><img src="figma/win-max.svg" alt=""></i><i><img src="figma/win-close.svg" alt=""></i></span></header>
+<div class="from">From: Shaswat.Mishra@visithealth</div><p>Shubhangi is a highly collaborative and communicative individual. She thrives in fast-paced environments and effectively communicates complex design concepts to both technical and non-technical stakeholders. She readily adapts to feedback and embraces iterative design processes, always striving for the best possible outcome.</p><footer>Shaswat Mishra · Product Manager, Visit Health | Ex-Cognizant</footer></article></div>
+</section>
+</main>
 
-  <div id="scrim" class="scrim" data-close-directory hidden></div>
-  <aside id="directory" class="directory" role="dialog" aria-modal="true" aria-labelledby="dir-title" hidden>
-    <header class="dir-head">
-      <div>
-        <p class="eyebrow">Prefer a list?</p>
-        <h2 id="dir-title" tabindex="-1">Project directory</h2>
-      </div>
-      <button type="button" class="btn icon-btn" data-close-directory aria-label="Close directory"><span data-icon="close"></span></button>
-    </header>
-    <p class="dir-intro">Jump straight to any part of the portfolio. No walking needed.</p>
-    <ul id="dir-list" class="dir-list"></ul>
-    <div class="dir-foot">
-      <a class="btn btn-primary" data-resume href="#"><span data-icon="file"></span> View resume</a>
-      <p class="dir-keys"><kbd>Tab</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close · <kbd>D</kbd> directory</p>
-    </div>
-  </aside>
+<footer class="foot"><a class="logo" href="#home">Shubhangi</a><div class="socials"><a class="soc s-blue" href="https://www.linkedin.com/in/shubhangi-sharma-product/" target="_blank" rel="noopener">LinkedIn<img src="figma/arrow-foot.svg" alt=""></a><a class="soc s-pink" href="https://www.figma.com/@shubhangi_" target="_blank" rel="noopener">Figma<img src="figma/arrow-foot.svg" alt=""></a><a class="soc s-amber" href="https://github.com/Menameshubhi/" target="_blank" rel="noopener">GitHub<img src="figma/arrow-foot.svg" alt=""></a><a class="soc s-green" href="https://medium.com/@menameshubhi" target="_blank" rel="noopener">Medium<img src="figma/arrow-foot.svg" alt=""></a></div><p>© 2026 Shubhangi Sharma. Made with coffee, creativity &amp; Claude code</p></footer>
 
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-
-  <noscript>
-    <div class="noscript">
-      <h2>Shubhangi Sharma, Product Designer</h2>
-      <p>This interactive portfolio needs JavaScript. Please enable it to explore the world.</p>
-    </div>
-  </noscript>
-
-  <script src="js/content.js"></script>
-  <script src="js/art.js"></script>
-  <script src="js/ui.js"></script>
-  <script src="js/app.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="room-content.js?v=5"></script>
+<script src="room3d.js?v=6"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
