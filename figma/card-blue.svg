@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="525" height="367" viewBox="0 0 525 367" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 3" clip-path="url(#clip0_0_18)">
+<path id="Subtract" d="M525 243C525 256.255 514.255 267 501 267H449C435.745 267 425 277.745 425 291V343C425 356.255 414.255 367 401 367H24C10.7452 367 0 356.255 0 343V24C0 10.7452 10.7452 0 24 0H501C514.255 0 525 10.7452 525 24V243Z" fill="#DFEBFF"/>
+</g>
+<defs>
+<clipPath id="clip0_0_18">
+<rect width="525" height="367" fill="white"/>
+</clipPath>
+</defs>
+</svg>
