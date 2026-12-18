@@ -16,7 +16,7 @@ window.PORTFOLIO = {
   person: {
     name: "Shubhangi Sharma",
     title: "Product Designer",
-    experience: "5+ years",
+    experience: "6 years",
     resumeUrl: "https://drive.google.com/file/d/1mqF1_39P7wf1nsN-KZJa4cewsY_ddjUX/view?usp=sharing",
     email: "shubhisharma304@gmail.com",
     links: [
@@ -31,10 +31,7 @@ window.PORTFOLIO = {
   /* ---------------------------------------------------------------- Home -- */
   home: {
     about:
-      "Hi, I'm Shubhangi, a Product Designer based in Bengaluru with 5+ years of experience scaling 0-to-1 platforms " +
-      "and enterprise ecosystems. I turn complex problems into intuitive, empathetic designs, with a focus on AI-driven " +
-      "experiences and strategic design systems. I currently craft products at Interview Kickstart, and I also build " +
-      "independent products with engineering friends.",
+      "Hi, I'm Shubhangi, a Product Designer based in Bengaluru with 6 years in design (5 in product design), scaling 0-to-1 platforms and enterprise ecosystems. I turn complex problems into intuitive, empathetic designs, with a focus on AI-driven experiences and strategic design systems. At Interview Kickstart I designed career products, and I also build independent products with engineering friends.",
     portrait: "",           // optional photo, e.g. "assets/images/shubhangi.jpg"
     paintings: [
       { title: "[Painting title]", caption: "[Medium · Year]", image: "", alt: "" },
@@ -120,8 +117,8 @@ window.PORTFOLIO = {
       id: "interview-kickstart",
       name: "Interview Kickstart",
       role: "Product Designer 2",
-      dates: "Sep 2025 – Present · Remote, Bengaluru",
-      intro: "Crafting career products for Interview Kickstart, from learner tools to the design system behind them.",
+      dates: "Sep 2025 – Sep 2026 · Remote, Bengaluru",
+      intro: "Crafted career products for Interview Kickstart, from learner tools to the design system behind them.",
       projects: [
         {
           title: "Mobile app for career tools",
