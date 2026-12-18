@@ -17,7 +17,7 @@ window.PORTFOLIO = {
     name: "Shubhangi Sharma",
     title: "Product Designer",
     experience: "5+ years",
-    resumeUrl: "https://drive.google.com/file/d/1aO04Zy1ZIdRG37FtXN1p9bG4LeK8wnMf/view?usp=drive_link",
+    resumeUrl: "https://drive.google.com/file/d/1mqF1_39P7wf1nsN-KZJa4cewsY_ddjUX/view?usp=sharing",
     email: "shubhisharma304@gmail.com",
     links: [
       { label: "LinkedIn", url: "https://www.linkedin.com/in/shubhangi-sharma-product/" },
